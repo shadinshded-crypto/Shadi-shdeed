@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>poco x3 pro</title>
+</head>
+<body>
+<img src="https://i.postimg.cc/59ZQJWXG/Xiaomi-Poco-X3-Pro-1.webp" alt="" width="400" height="400" />
+<br />
+<br />
+display : IPS lcd
+<br />
+processor : snapdragon 860
+<br />
+battery : 5000 mA
+<br />
+charger : 33 w
+<br />
+<br />
+<form action="add_to_cart.php" method="POST">
+<label for="num">Number of pieces</label>
+<input type="range" id="num"
+name="number_of_pieces" value="1"
+min="1" max="100" step="1"
+oninput="output.value = num.value"
+>
+<output id="output" for="num">1</output>
+<input type="hidden" name="name_of_piece"
+value="poco x3 pro">
+<input type="hidden" name="id" value="111">
+<input type="hidden" name="price" value="200">
+<br>
+<br>
+<button type="submit">أضف الى السلة</button>
+</form>
+<br />
+<br />
+<a href="Basic.html">Back</a>
+</body>
+
+</html>

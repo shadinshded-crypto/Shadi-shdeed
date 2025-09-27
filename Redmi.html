@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>note 13 pro</title>
+</head>
+<body>
+<img src="https://i.postimg.cc/jSCzq4s3/Redmi-Note-13-Pro-3-600x600.webp" alt="" width="400" height="400" />
+<br />
+<br />
+display : AMOLED
+<br />
+processor : mediatek G99 ultra
+<br />
+battery : 5000 mA
+<br />
+charger : 67 w
+<br />
+<br />
+<form action="add_to_cart.php" method="POST">
+<label for="num">Number of pieces</label>
+<input type="range" id="num"
+name="number_of_pieces" value="1"
+min="1" max="100" step="1"
+oninput="output.value = num.value"
+>
+<output id="output" for="num">1</output>
+<input type="hidden" name="name_of_piece"
+value="redmi note 13 pro">
+<input type="hidden" name="id" value="112">
+<input type="hidden" name="price" value="170">
+<br>
+<br>
+<button type="submit">أضف الى السلة</button>
+</form>
+<br />
+<br>
+<a href="Basic.html">Back</a>
+</body>
+
+</html>
